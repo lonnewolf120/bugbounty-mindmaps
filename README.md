@@ -42,6 +42,7 @@
 |The Cyber Guy - Recon|[🔗](https://raw.githubusercontent.com/imran-parray/Mind-Maps/master/The%20Cyber%20Guy%20-%20Recon%20Mindmap/theCyberGuy_Recon_V1.0.png)|🔴|in this mindmap the CyberGuy shares his Recon Methodology|[theCyberGuy0](https://twitter.com/theCyberGuy0)|
 |Penetration Testing Certifications|[🔗](https://github.com/imran-parray/Mind-Maps/blob/master/Penetration%20Testing%20Certification%20-%20Tahar/mindmap.jpeg)|🔴🔵|in this mindmap Tahar Tries to uncover the list of Certification in the field of Penetration testing|[MrTaharAmine](https://twitter.com/MrTaharAmine)|
 |Linux Privilege Escalation |[🔗](https://github.com/imran-parray/Mind-Maps/blob/master/Linux%20Privilege%20Escalation%20-%20Mindmap/Linux_Previlege_Escalation.png)|🔴|this mindmap shows several linux privilege escalation Techniques|[Source](https://twitter.com/hackinarticles/status/1464075216993206274?s=28)|
+|AI-Assisted Bug Bounty - Agent Harness Guide|[🔗](AI-Assisted%20Bug%20Bounty%20-%20Agent%20Harness%20Guide/README.md)|🔴🔵|Guide + mindmap for building an AI-agent harness for authorized bug bounty work: evidence-gated memory, step auditing, cost model, independent review, code scope gates|Community (based on Jensec's LoupeFactory lessons)|
 
 ---
 
